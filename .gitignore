@@ -1,0 +1,19 @@
+# Node
+client/node_modules/
+node_modules/
+
+# Python
+server/__pycache__/
+*.pyc
+venv/
+.env
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
